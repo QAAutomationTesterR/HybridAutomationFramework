@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T17:46:53 IST" name="Suite" finished-at="2025-12-27T17:47:29 IST" duration-ms="35884">
+    <groups>
+      <group name="Sanity">
+        <method signature="TC02_LoginAccount.loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" name="loginTests" class="testClasses.TC02_LoginAccount"/>
+        <method signature="TC02_LoginAccount.loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" name="loginTests" class="testClasses.TC02_LoginAccount"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC01_RegisterAccount.registerAccount()[pri:0, instance:testClasses.TC01_RegisterAccount@710f4dc7]" name="registerAccount" class="testClasses.TC01_RegisterAccount"/>
+        <method signature="TC02_LoginAccount.loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" name="loginTests" class="testClasses.TC02_LoginAccount"/>
+        <method signature="TC01_RegisterAccount.registerAccount()[pri:0, instance:testClasses.TC01_RegisterAccount@1757cd72]" name="registerAccount" class="testClasses.TC01_RegisterAccount"/>
+        <method signature="TC02_LoginAccount.loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" name="loginTests" class="testClasses.TC02_LoginAccount"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2025-12-27T17:46:53 IST" name="Test1" finished-at="2025-12-27T17:47:14 IST" duration-ms="20621">
+      <class name="testClasses.TC02_LoginAccount">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" started-at="2025-12-27T17:47:03 IST" name="setup" finished-at="2025-12-27T17:47:06 IST" duration-ms="2704" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" started-at="2025-12-27T17:47:08 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:09 IST" duration-ms="1590" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rk@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Tester]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" started-at="2025-12-27T17:47:09 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:10 IST" duration-ms="1358" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rrr@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[QATest]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" started-at="2025-12-27T17:47:10 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:12 IST" duration-ms="1505" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rsr@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[AutoTest]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" started-at="2025-12-27T17:47:12 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:14 IST" duration-ms="1596" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ragurammech001@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Testing@12]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testClasses.TC02_LoginAccount@7817fd62]" started-at="2025-12-27T17:47:14 IST" name="tearDown" finished-at="2025-12-27T17:47:14 IST" duration-ms="398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testClasses.TC02_LoginAccount -->
+      <class name="testClasses.TC01_RegisterAccount">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC01_RegisterAccount@710f4dc7]" started-at="2025-12-27T17:46:53 IST" name="setup" finished-at="2025-12-27T17:47:00 IST" duration-ms="6463" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="registerAccount()[pri:0, instance:testClasses.TC01_RegisterAccount@710f4dc7]" started-at="2025-12-27T17:47:00 IST" name="registerAccount" finished-at="2025-12-27T17:47:03 IST" duration-ms="2918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testClasses.TC01_RegisterAccount@710f4dc7]" started-at="2025-12-27T17:47:03 IST" name="tearDown" finished-at="2025-12-27T17:47:03 IST" duration-ms="532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testClasses.TC01_RegisterAccount -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-12-27T17:47:14 IST" name="Test2" finished-at="2025-12-27T17:47:29 IST" duration-ms="15203">
+      <class name="testClasses.TC02_LoginAccount">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" started-at="2025-12-27T17:47:20 IST" name="setup" finished-at="2025-12-27T17:47:23 IST" duration-ms="2922" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" started-at="2025-12-27T17:47:23 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:25 IST" duration-ms="1493" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rk@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Tester]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" started-at="2025-12-27T17:47:25 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:26 IST" duration-ms="1382" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rrr@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[QATest]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" started-at="2025-12-27T17:47:26 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:27 IST" duration-ms="1116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rsr@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[AutoTest]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method signature="loginTests(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" started-at="2025-12-27T17:47:27 IST" name="loginTests" data-provider="AppTestData" finished-at="2025-12-27T17:47:29 IST" duration-ms="1755" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ragurammech001@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Testing@12]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testClasses.TC02_LoginAccount@445b295b]" started-at="2025-12-27T17:47:29 IST" name="tearDown" finished-at="2025-12-27T17:47:29 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testClasses.TC02_LoginAccount -->
+      <class name="testClasses.TC01_RegisterAccount">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testClasses.TC01_RegisterAccount@1757cd72]" started-at="2025-12-27T17:47:14 IST" name="setup" finished-at="2025-12-27T17:47:17 IST" duration-ms="2964" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="registerAccount()[pri:0, instance:testClasses.TC01_RegisterAccount@1757cd72]" started-at="2025-12-27T17:47:17 IST" name="registerAccount" finished-at="2025-12-27T17:47:19 IST" duration-ms="2393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testClasses.TC01_RegisterAccount@1757cd72]" started-at="2025-12-27T17:47:19 IST" name="tearDown" finished-at="2025-12-27T17:47:20 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testClasses.TC01_RegisterAccount -->
+    </test> <!-- Test2 -->
+  </suite> <!-- Suite -->
+</testng-results>

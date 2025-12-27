@@ -1,0 +1,344 @@
+[2025-12-26 00:01:07.167] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:01:07.308] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:01:07.765] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:01:08.847] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:01:19.652] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:19.762] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:20.043] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:01:20.890] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:20.958] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:21.284] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:01:22.139] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:22.210] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:22.483] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:01:22.707] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:23.290] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:23.542] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:01:30.778] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:01:30.887] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:01:31.386] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:01:32.721] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:01:43.016] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:43.159] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:43.538] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:01:44.483] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:44.582] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:44.895] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:01:45.891] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:45.991] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:46.310] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:01:46.892] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:01:47.058] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:01:47.352] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:08:50.197] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:08:50.363] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:08:50.854] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:08:52.017] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:09:03.428] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:03.588] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:03.917] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:09:04.198] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:05.128] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:05.401] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:09:06.567] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:06.651] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:06.962] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:09:07.655] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:07.766] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:08.081] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:09:10.823] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:09:10.990] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:09:11.482] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:09:12.569] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:09:22.716] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:22.824] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:23.152] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:09:24.212] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:24.288] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:24.569] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:09:25.481] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:25.552] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:25.853] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:09:26.469] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:09:26.570] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:09:26.849] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:17:32.008] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:17:32.136] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:17:32.592] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:17:33.782] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:19:20.949] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:19:21.072] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:19:21.638] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:19:22.733] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:20:18.510] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:20:18.614] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:20:19.049] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:20:20.394] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:20:30.925] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:31.065] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:31.411] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:20:32.366] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:32.460] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:32.765] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:20:34.318] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:34.408] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:34.821] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:20:35.864] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:35.939] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:36.199] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:20:41.328] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:20:41.459] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:20:41.982] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:20:43.138] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:20:53.045] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:53.191] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:53.550] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:20:54.457] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:54.530] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:54.838] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:20:55.861] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:55.948] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:56.236] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:20:56.877] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:20:56.979] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:20:57.265] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:22:36.028] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:22:36.136] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:22:36.555] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:22:37.788] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:22:51.458] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:22:51.558] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:22:51.848] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:22:52.703] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:22:52.780] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:22:53.032] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:22:53.239] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:22:53.923] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:22:54.173] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:22:54.763] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:22:54.844] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:22:55.086] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:22:59.145] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:22:59.277] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:23:00.284] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:23:01.368] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:23:11.585] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:23:11.751] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:23:12.126] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:23:13.068] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:23:13.155] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:23:13.444] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:23:14.324] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:23:14.413] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:23:14.706] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:23:15.341] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:23:15.470] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:23:15.776] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:22.177] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:36:22.279] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:36:22.784] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:36:23.843] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:36:34.301] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:34.381] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:34.667] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:34.894] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:35.513] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:35.761] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:36.671] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:36.747] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:37.000] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:37.569] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:37.657] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:37.919] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:41.756] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 00:36:41.852] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 00:36:42.297] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 00:36:43.302] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 00:36:53.225] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:53.327] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:53.675] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:55.005] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:55.076] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:55.388] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:56.222] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:56.301] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:56.589] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 00:36:57.223] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 00:36:57.316] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 00:36:57.626] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:14:47.598] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:14:47.688] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:14:48.061] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:14:48.874] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:14:58.897] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:14:58.979] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:14:59.278] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:14:59.460] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:15:00.111] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:15:00.721] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:15:00.875] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:15:07.424] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:15:07.821] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:15:08.686] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:15:08.749] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:15:08.984] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:19:37.472] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:19:37.549] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:19:37.898] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:19:38.688] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:19:49.022] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:19:49.083] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:19:49.577] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:19:49.747] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:19:50.357] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:19:50.576] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:19:51.287] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:19:51.337] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:19:51.550] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:19:51.693] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:19:52.150] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:19:52.354] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:22:51.934] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:22:52.013] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:22:52.360] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:22:53.249] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:23:03.192] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:23:03.260] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:23:03.538] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:23:03.712] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:23:04.349] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:23:04.589] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:23:05.303] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:23:05.349] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:23:05.556] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:23:06.051] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:23:06.102] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:23:06.315] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:26:14.864] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:26:14.965] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:26:15.392] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:26:16.200] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:26:26.336] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:26:26.409] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:26:26.657] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:26:27.498] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:26:27.546] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:26:27.779] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:26:28.495] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:26:28.541] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:26:28.762] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:26:28.897] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:26:29.304] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:26:29.549] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:27:36.710] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:27:36.798] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:27:37.238] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:27:38.036] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:27:47.833] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:27:47.901] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:27:48.193] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:27:48.961] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:27:49.009] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:27:49.256] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:27:49.984] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:27:50.035] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:27:50.278] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:27:50.407] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:27:50.841] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:27:51.083] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:30:44.321] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:30:44.397] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:30:44.772] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:30:45.612] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:30:55.817] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:30:55.879] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:30:56.140] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:30:56.307] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:30:56.982] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:30:57.220] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:30:57.347] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:30:58.001] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:30:58.239] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:30:58.365] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:30:58.772] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:30:59.051] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:31:02.157] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:31:02.215] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:31:02.667] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:31:03.437] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:31:12.966] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:31:13.030] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:31:13.278] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:31:14.086] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:31:14.131] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:31:14.356] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:31:15.069] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:31:15.112] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:31:15.343] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:31:15.833] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:31:15.895] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:31:16.113] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:01.975] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:32:02.048] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:32:02.466] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:32:03.310] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:32:13.584] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:13.644] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:13.880] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:14.034] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:14.666] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:14.887] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:15.017] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:15.640] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:15.879] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:16.012] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:16.426] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:16.636] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:19.049] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:32:19.104] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:32:19.480] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:32:20.256] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:32:29.789] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:29.848] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:30.106] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:30.260] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:30.899] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:31.124] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:31.854] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:31.919] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:32.132] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:32:32.617] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:32:32.672] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:32:32.919] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:19.816] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:34:19.893] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:34:20.262] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:34:21.471] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:34:24.439] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:24.524] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:24.787] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:25.586] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:25.645] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:25.886] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:26.596] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:26.656] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:26.894] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:27.407] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:27.475] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:27.723] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:30.985] [main] INFO  TC01_RegisterAccount - Execution is just begin
+[2025-12-26 12:34:31.050] [main] INFO  TC01_RegisterAccount - Navigated to MyAccount
+[2025-12-26 12:34:31.456] [main] INFO  TC01_RegisterAccount - Navigated to Register
+[2025-12-26 12:34:32.605] [main] INFO  TC01_RegisterAccount - Navigated to Registration Confirmation
+[2025-12-26 12:34:34.911] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:34.986] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:35.243] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:35.980] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:36.028] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:36.256] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:36.989] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:37.035] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:37.257] [main] INFO  TC02_LoginAccount - Navigated to Login
+[2025-12-26 12:34:37.388] [main] INFO  TC02_LoginAccount - Execution is just begin
+[2025-12-26 12:34:37.823] [main] INFO  TC02_LoginAccount - Navigated to MyAccount
+[2025-12-26 12:34:38.035] [main] INFO  TC02_LoginAccount - Navigated to Login
